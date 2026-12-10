@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Viktoriia Slobodeniuk">
+    <meta name="keywords" content="ryby, ryba, zwierzęta morskie, ocean, morze">
+    <meta name="description" content="Strona o zwierzętach morskich i oceanicznych">
+    <link rel="stylesheet" href="style.css">
+    <title>7 cudów morza - ankieta</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo" id="gora">
+            7 cudownych zwierzat morskich
+            <img src="zdjecia/anchovy.png" alt="pływająca rybka" id="fish1">
+            <img src="zdjecia/anchovy.png" alt="pływająca rybka" id="fish2">
+        </div>
+
+    </header>
+    <nav>
+        <div class="leftSide"></div>
+        <div class="main">
+            <a href="index_Slobodeniuk.html">Strona główna</a>
+            <a href="index_multimedia.html">Galeria zdjęć</a>
+            <a href="index_ankieta.html" class="active">Ankieta</a>
+        </div>
+        <div class="rightSide"></div>
+    </nav>
+    <section>
+        <div class="title">
+            Ankieta
+        </div>
+        <form>
+            <fieldset id="ankieta">
+                <legend>Pytania</legend>
+                <p>1. Które zwierzę najbardziej Ci się podoba?</p>
+                <input type="radio" id="dumbo" name="favAnimal" value="Osmiornica Dumbo">
+                <label for="dumbo">Ośmiornica Dumbo</label><br>
+
+                <input type="radio" id="kalamarnica" name="favAnimal" value="Kalamarnica olbrzymia">
+                <label for="kalamarnica">Kałamarnica olbrzymia</label><br>
+
+                <input type="radio" id="rekin" name="favAnimal" value="Rekin wielorybi">
+                <label for="rekin">Rekin wielorybi</label><br>
+
+                <input type="radio" id="pletwal" name="favAnimal" value="Pletwal blekitny">
+                <label for="pletwal">Płetwał błękitny</label><br>
+
+                <input type="radio" id="manta" name="favAnimal" value="Manta oceaniczna">
+                <label for="manta">Manta oceaniczna</label><br>
+
+                <input type="radio" id="aniol" name="favAnimal" value="Aniol morski">
+                <label for="aniol">Anioł morski</label><br>
+
+                <input type="radio" id="zebroplawy" name="favAnimal" value="Zebroplawy">
+                <label for="zebroplawy">Żebropławy</label><br>
+
+                <br>
+                <label for="animals">2. Które z tych zwierząt chciałabyś/łbys zobaczyć na żywo?</label><br>
+                <select id="animals" name="animals">
+                    <option value="kalamarnica">Kałamarnica</option>
+                    <option value="osmiornica">Ośmiornica</option>
+                    <option value="rekin">Rekin</option>
+                    <option value="pletwal">Płetwał</option>
+                    <option value="manta">Manta</option>
+                    <option value="aniol">Anioł morski</option>
+                    <option value="zebroplawy">Żebropławy</option>
+                </select>
+
+                <p>3. Co najbardziej zainteresowało Cię w tych cudownych zwierzętach?</p>
+                <input type="checkbox" name="powod1" id="powod1" value="Wyglad">
+                <label for="powod1">Wygląd</label><br>
+
+                <input type="checkbox" name="powod2" id="powod2" value="Rozmiary">
+                <label for="powod2">Rozmiary</label><br>
+
+                <input type="checkbox" name="powod3" id="powod3" value="Sposob odzywiania">
+                <label for="powod3">Sposób odżywiania</label><br>
+
+                <input type="checkbox" name="powod4" id="powod4" value="Zachowanie">
+                <label for="powod4">Zachowanie</label><br>
+
+                <input type="checkbox" name="powod5" id="powod5" value="Miejsce zycia">
+                <label for="powod5">Miejsce życia</label><br>
+
+                <input type="checkbox" name="powod6" id="powod6" value="Ciekawostki">
+                <label for="powod6">Ciekawostki</label><br>
+
+                <br><label for="howMany">4. Ile zwierząt zapamiętałeś z tej strony?</label><br>
+                <input type="number" id="howMany" name="howMany" min="0" max="7">
+
+
+                <p>5. Czy chciałabyś odkrywać tajemnice głebin oceanu?</p>
+                <input type="radio" id="tak" name="doYouWant" value="tak">
+                <label for="tak">Tak, zdecydowanie!</label><br>
+
+                <input type="radio" id="moze" name="doYouWant" value="moze">
+                <label for="moze">Może, ale trochę się boję</label><br>
+
+                <input type="radio" id="nie" name="doYouWant" value="nie">
+                <label for="nie">Nie, wolę oglądać zdjecia</label><br>
+
+                <p>6. Jakie inne zwierzę morskie chciałabyś/łbys poznać?</p>
+                <textarea name="discover" rows="10" cols="35"></textarea>
+
+                <br><br><label for="opinion">7. Jak oceniasz moją stronę o zwierzętach?</label><br>
+                <input type="range" id="opinion" name="opinion" min="0" max="5">
+
+                <br><br>
+                <input type="submit" value="Wyślij">
+                <input type="reset" value="Wyczyść">
+            </fieldset>
+        </form>
+    </section>
+</body>
+
+</html>
